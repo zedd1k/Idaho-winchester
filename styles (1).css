@@ -1,3 +1,37 @@
+
+header{
+  display: grid;
+  grid-template-columns: 10% 35% 1fr 1fr 1fr;
+  height: 10vh;
+  text-align: center;
+  outline: 2px solid black;
+  /* border-radius: 15px; */
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+
+}
+header img{
+  width: 100px;
+    margin: 11px auto;
+
+}
+header h4{
+  margin: 20px auto;
+
+}
+header a{
+  margin: 20px auto;
+}
+
+
+
+
+
+
+
+
+/* Below is the pre-inputted css for the rifle animation and other css. Above is my own css */
+
 /* ===== Rifle assembly: HTML + CSS only (no JavaScript) =====
    Uses CSS scroll-driven animations (animation-timeline).
    Works in Chrome/Edge 115+, Safari 26+, Firefox 159+.
@@ -15,12 +49,13 @@
 * { box-sizing: border-box; }
 
 body {
-  margin: 0;
+  margin: 10px;
   background: var(--parchment);
   color: var(--walnut);
   font-family: var(--body-font);
   font-size: 1.125rem;
   line-height: 1.6;
+
 }
 
 h2 { font-family: var(--heading-font); font-size: 2rem; margin: .25rem 0 .75rem; }
