@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles (1).css">
     <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 </head>
 <body>
     <header>
@@ -17,17 +20,126 @@
     </header>
     <div id ="hero">
         <div id = "left-hero">
-            <h3>IDAHO'STATE FIREARM</h3>
+            <h3>IDAHO'S STATE FIREARM</h3>
             <h1>Winchester Model 1873</h1>
             <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sint delectus dolor laborum voluptatem veritatis qui. Libero, repudiandae blanditiis illum possimus labore alias error voluptates fugiat placeat sit, explicabo odio dolor?</p>
             <button>
                 Start Scrolling
             </button>
+            
+            
+        </div>
+        <div id="right-hero">
             <img src="" alt="">
         </div>
     </div>
     <main>
+  <section class="build">
 
+    <!-- STICKY RIFLE STAGE -->
+    <div class="stage">
+      <svg viewBox="150 270 1570 370" role="img"
+           aria-label="Winchester Model 1873 silhouette assembling as you scroll">
+
+        <path id="p-stock" class="part" d="M185 452 L470 393 Q500 392 522 408 Q548 410 572 398 L645 368 L705 412 L520 485 L203 614 Q216 535 185 452 Z"/>
+
+        <path id="p-receiver" class="part" d="M648 366 Q668 340 705 322 Q720 315 742 315 L1275 315 L1275 365 Q1272 376 1255 377 L925 384 L915 388 L805 388 Q790 392 776 401 L700 415 L645 372 Z"/>
+
+        <path id="p-barrel" class="part" d="M1275 315 L1684 315 Q1693 316 1693 325 L1693 337 Q1691 342 1684 342 L1275 342 Z"/>
+
+        <g id="p-mag" class="part">
+          <rect x="1275" y="347" width="412" height="20" rx="6"/>
+          <rect x="1533" y="340" width="24" height="34" rx="3"/>
+        </g>
+
+        <path id="p-hammer" class="part" d="M678 295 Q693 296 704 323 L689 327 Q691 308 678 295 Z"/>
+
+        <g id="p-lever" class="part">
+          <path fill-rule="evenodd" d="M692 410 Q700 398 745 398 Q780 400 776 426 Q768 460 735 463 Q700 463 690 436 Z M696 428 A26 22 0 1 0 748 428 A26 22 0 1 0 696 428 Z"/>
+          <rect x="-56" y="-19" width="112" height="38" rx="19"
+                transform="translate(642 466) rotate(-22)"
+                style="fill:none;stroke:currentColor;stroke-width:5"/>
+          <circle cx="562" cy="478" r="8"/>
+        </g>
+
+        <g id="p-sights" class="part">
+          <path d="M965 315 L968 305 L985 298 L1000 297 L1030 304 L1032 315 Z"/>
+          <rect x="1644" y="299" width="14" height="17" rx="3"/>
+        </g>
+      </svg>
+
+      <!-- 7 progress segments: one fills per chapter -->
+      <div class="segs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+      <!-- Part label: one line fades in per chapter -->
+      <div class="labels" aria-hidden="true">
+        <div class="begin">Scroll to begin ↓</div>
+        <span class="l">Part 1 of 7 · Stock</span>
+        <span class="l">Part 2 of 7 · Receiver</span>
+        <span class="l">Part 3 of 7 · Barrel</span>
+        <span class="l">Part 4 of 7 · Magazine tube</span>
+        <span class="l">Part 5 of 7 · Hammer</span>
+        <span class="l">Part 6 of 7 · Lever</span>
+        <span class="l">Part 7 of 7 · Sights</span>
+      </div>
+    </div>
+
+    <!-- STORY CHAPTERS (chapter 1 builds the stock, chapter 2 the receiver, and so on) -->
+    <div class="chapters">
+
+      <article class="chapter">
+        <p class="tag">Chapter 1 · The Stock</p>
+        <h2>[Story title]</h2>
+        <p>[2–3 sentence story goes here.]</p>
+        <p class="fact">Quick fact: [one line]</p>
+      </article>
+
+      <article class="chapter">
+        <p class="tag">Chapter 2 · The Receiver</p>
+        <h2>[Story title]</h2>
+        <p>[2-3 sentence story goes here.]</p>
+        <p class="fact">Quick fact: [one line]</p>
+      </article>
+
+      <article class="chapter">
+        <p class="tag">Chapter 3 · The Barrel</p>
+        <h2>[Story title]</h2>
+        <p>[2–3 sentence story goes here.]</p>
+        <p class="fact">Quick fact: [one line]</p>
+      </article>
+
+      <article class="chapter">
+        <p class="tag">Chapter 4 · The Magazine</p>
+        <h2>[Story title]</h2>
+        <p>[2–3 sentence story goes here.]</p>
+        <p class="fact">Quick fact: [one line]</p>
+      </article>
+
+      <article class="chapter">
+        <p class="tag">Chapter 5 · The Hammer</p>
+        <h2>[Story title]</h2>
+        <p>[2–3 sentence story goes here.]</p>
+        <p class="fact">Quick fact: [one line]</p>
+      </article>
+
+      <article class="chapter">
+        <p class="tag">Chapter 6 · The Lever</p>
+        <h2>[Story title]</h2>
+        <p>[2–3 sentence story goes here.]</p>
+        <p class="fact">Quick fact: [one line]</p>
+      </article>
+
+      <article class="chapter">
+        <p class="tag">Chapter 7 · The Sights</p>
+        <h2>[Story title]</h2>
+        <p>[2–3 sentence story goes here.]</p>
+        <p class="fact">Quick fact: [one line]</p>
+      </article>
+
+    </div>
+  </section>
+
+</body>
     </main>
 </body>
 </html>
