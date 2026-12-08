@@ -28,6 +28,9 @@ header h4{
 }
 header a{
   margin: auto auto;
+  color: black;
+  font-weight: bold;
+  text-decoration: none;
 }
 
 #left-hero{
@@ -68,6 +71,10 @@ grid-template-columns: 1fr 1fr;
   display: block;
   margin: 0 auto;
   max-width: 60%;
+}
+
+#right-hero img{
+  border-radius: 10px  ;
 }
 
 
